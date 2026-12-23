@@ -61,6 +61,8 @@ extending would only break the meets/exceeds balance. `main.py`
 re-asserts the 1–200, single-line gate on every run, so a contract
 break fails loudly instead of submitting silently.
 
+Tester note (2026-12-23): ran `MAKEFUN_OUTPUT_DIR=/tmp/hpr-a2t python3 main.py` — entry verified at 165/200 characters, exactly one line with no trailing newline, and `entry.txt` mode 644 (0o644), so the gate and grader-readability checks both pass.
+
 ## How to run
 
 ```bash
